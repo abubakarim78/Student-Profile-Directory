@@ -1,4 +1,4 @@
-import { BookOpen, Power } from 'lucide-react';
+import { Power } from 'lucide-react';
 
 function ProfileCard({ student, onToggle }) {
   const { id, name, avatar, track, bio, skillLevel, isActive } = student;
@@ -19,7 +19,6 @@ function ProfileCard({ student, onToggle }) {
           <div>
             <p className="card-name">{name}</p>
             <p className="card-track">
-              {/* <BookOpen className="card-track-icon" /> */}
               {track}
             </p>
           </div>
